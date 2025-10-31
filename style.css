@@ -1,0 +1,27 @@
+body {
+  text-align: center;
+  background-color: #e3e3e4;
+  font-family: Arial, sans-serif;
+  margin-top: 30px;
+}
+
+canvas {
+  background-color: #000;
+  border: 2px solid #333;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#score {
+  font-weight: bold;
+}
+
+#gameover {
+  color: red;
+  font-weight: bold;
+}
